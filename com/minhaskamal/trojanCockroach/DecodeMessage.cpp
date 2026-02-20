@@ -54,15 +54,13 @@ int main(){
 
 
 char* decode(int i){
-    char* ch;
+    static char* ch; // Use static or local but ensured assignment
+    ch = "[U?]"; // default
 
     if(remember==i){
-        ch="";
-        return ch;
-    }else{
-        remember=0;
-        return ch; // :)
+        return "";
     }
+    remember=0;
 
     switch(i){
     case 1:
